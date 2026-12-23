@@ -43,65 +43,18 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 ## SaaS/Hosted Platforms
 
-
-
-- **[Oracle Accounting Hub & Fusion Cloud ERP](https://oracle.com)**  
-
-  Enterprise subledger-to-general-ledger rules engine and financial suite that standardizes accounting entries from diverse operational and billing systems into a unified multi-entity GL.
-
-
-
-- **[SAP S/4HANA Finance](https://sap.com)**  
-
-  In-memory enterprise financial management platform featuring the Universal Journal (`ACDOCA`), real-time financial close, group reporting, and global tax/regulatory compliance.
-
-
-
-- **[Workday Financial Management](https://workday.com)**  
-
-  Cloud-native enterprise finance suite combining an object-based general ledger, continuous accounting, multi-dimensional reporting, and real-time consolidation.
-
-
-
-- **[BlackLine](https://blackline.com)**  
-
-  Cloud financial close and accounting automation platform streamlining high-volume transaction matching, balance sheet account reconciliations, journal entry workflows, and intercompany accounting.
-
-
-
-- **[Oracle NetSuite](https://netsuite.com)**  
-
-  Leading cloud ERP and financial management platform offering multi-subsidiary consolidation (`OneWorld`), automated revenue recognition (ASC 606 / IFRS 15), and real-time general ledger reporting.
-
-
-
-- **[Sage Intacct](https://sage.com)**  
-
-  AICPA-preferred cloud financial management system renowned for multi-dimensional general ledgers, multi-entity consolidations, SaaS subscription billing, and project accounting.
-
-
-
-- **[Microsoft Dynamics 365 Finance](https://microsoft.com)**  
-
-  Enterprise financial operations platform providing AI-assisted cash-flow forecasting, automated global tax calculation, multi-currency general ledgers, and compliance management.
-
-
-
-- **[Infor Financials & Supply Management](https://infor.com)**  
-
-  Multi-tenant cloud enterprise accounting suite designed for complex global organizations with multi-book accounting, dimension-based reporting, and industry-specific compliance.
-
-
-
-- **[OneStream](https://onestream.com)**  
-
-  Unified Corporate Performance Management (CPM) platform consolidating financial close, multi-entity consolidation, budgeting, planning, and financial signaling into a single application.
-
-
-
-- **[FloQast](https://floqast.com)**  
-
-  Accountant-built close management and reconciliation software integrating with ERPs and spreadsheets to orchestrate month-end checklists, flux analysis, and audit readiness.
+| Product | Description | Pricing (Starting Tier) | Free Tier / Trial Limits | Company Size (Revenue / Valuation) |
+| :--- | :--- | :--- | :--- | :--- |
+| **[Microsoft Dynamics 365 Finance](https://microsoft.com)** | Enterprise financial operations platform providing AI-assisted cash-flow forecasting, automated global tax calculation, multi-currency general ledgers, and compliance management. | **$210/user/month** (Base; $300/user/month Premium; $8/user/month Team Member) | **30-day free trial** (Dynamics 365 Finance & Operations sandbox) | **~$331.84B** FY26 revenue / **~$3.36T** market cap |
+| **[Oracle Accounting Hub & Fusion Cloud ERP](https://oracle.com)** | Enterprise subledger-to-general-ledger rules engine and financial suite that standardizes accounting entries from diverse operational and billing systems into a unified multi-entity GL. | **$175/user/month** (Core Financials; up to $625/user/month; 10–25 user minimum) | **0-day product trial** (guided PoC/demo only; OCI offers 30-day $300 credit + Always Free infra) | **~$67.36B** FY26 revenue / **~$649.4B** market cap |
+| **[Oracle NetSuite](https://netsuite.com)** | Leading cloud ERP and financial management platform offering multi-subsidiary consolidation (`OneWorld`), automated revenue recognition (ASC 606 / IFRS 15), and real-time general ledger reporting. | **$999/month** base platform fee + **$129/user/month** (full user; 10-user typical minimum) | **0-day self-service trial** (guided live demos & custom PoC walkthroughs only) | **~$67.36B** FY26 parent revenue / **~$649.4B** parent market cap (Oracle) |
+| **[SAP S/4HANA Finance](https://sap.com)** | In-memory enterprise financial management platform featuring the Universal Journal (`ACDOCA`), real-time financial close, group reporting, and global tax/regulatory compliance. | **$180–$200/user/month** (Public Cloud entry tier) | **30-day free trial** (shared/dedicated tenant with sample data; extendable) | **~$41.6B** (€36.8B) FY25 revenue / **~$230B+** market cap |
+| **[Workday Financial Management](https://workday.com)** | Cloud-native enterprise finance suite combining an object-based general ledger, continuous accounting, multi-dimensional reporting, and real-time consolidation. | **$35–$100/employee/month** (PEPM headcount-based model) | **0-day core trial** (30-day trial available for Adaptive Planning add-on) | **~$9.55B** FY26 revenue / **~$39B** market cap |
+| **[Sage Intacct](https://sage.com)** | AICPA-preferred cloud financial management system renowned for multi-dimensional general ledgers, multi-entity consolidations, SaaS subscription billing, and project accounting. | **£1,200/month** (~$1,500/month) base subscription | **0-day self-service trial** (live guided product demos only) | **~$3.5B** (£2.78B) FY26 revenue / **~$13.3B** market cap |
+| **[Infor Financials & Supply Management](https://infor.com)** | Multi-tenant cloud enterprise accounting suite designed for complex global organizations with multi-book accounting, dimension-based reporting, and industry-specific compliance. | **$100/user/month** (CloudSuite Financials; 5–20 user minimum) | **0-day self-service trial** (structured live/video demos only) | **~$3.2B** est. annual revenue / **$13B** acquisition valuation |
+| **[BlackLine](https://blackline.com)** | Cloud financial close and accounting automation platform streamlining high-volume transaction matching, balance sheet account reconciliations, journal entry workflows, and intercompany accounting. | **$17,500/year** (~$1,458/month) entry mid-market contract | **0-day free trial** (personalized product demos only) | **~$748M** TTM revenue / **~$1.43B–$1.51B** market cap |
+| **[OneStream](https://onestream.com)** | Unified Corporate Performance Management (CPM) platform consolidating financial close, multi-entity consolidation, budgeting, planning, and financial signaling into a single application. | **$50,000/year** (~$4,167/month) entry-level implementation | **0-day free trial** (scheduled vendor demos & PoCs only) | **~$601.9M** FY25 revenue / **~$4.5B–$5.9B** pre-acquisition market cap |
+| **[FloQast](https://floqast.com)** | Accountant-built close management and reconciliation software integrating with ERPs and spreadsheets to orchestrate month-end checklists, flux analysis, and audit readiness. | **$10,000/year** (~$833/month) or **~$999/month** baseline (entity-based, unlimited users) | **0-day free trial** (scheduled custom walkthroughs only) | **$200M+** ARR (Jan 2026) / **$1.6B** Series E valuation |
 
 
 

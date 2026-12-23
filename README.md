@@ -1,47 +1,43 @@
-# Awesome-Enterprise-Accounting
-# Awesome-Enterprise-Accounting
+<div align="center">
+  <img src="./assets/banner.svg" alt="Awesome Enterprise Accounting Banner" width="100%" />
+</div>
 
-## Top Enterprise Accounting Ecosystem
+<p align="center">
+  <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a><a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
+  <img src="https://img.shields.io/badge/Last%20Updated-December%202026-0ea5e9?style=flat-square" alt="Last Updated" />
+  <img src="https://img.shields.io/badge/PRs-Welcome-10b981?style=flat-square" alt="PRs Welcome" />
+  <a href="https://github.com/ishandutta2007"><img alt="GiitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
+</p>
 
+# 📊 Awesome Enterprise Accounting
 
+> **Curated List of Enterprise Accounting SaaS Platforms & Open-Source Double-Entry Financial Ledgers**  
+> *Focused on Double-Entry General Ledgers, Multi-Entity Consolidation, Financial Close Management, Subledger Accounting Hubs, Automated Reconciliation & Programmable Financial Ledgers (GAAP / IFRS Compliant)*
 
-**Curated List of SaaS/Commercial Products & Open-Source GitHub Projects**  
+This repository tracks the leading **commercial enterprise accounting SaaS platforms** and **open-source accounting & ERP GitHub projects**. These systems automate multi-entity, multi-currency double-entry general ledgers, subledger-to-GL accounting rules engines, intercompany eliminations, bank and account reconciliations, month-end financial close checklists, fixed asset depreciation, and audit-ready financial statements for CFOs, financial systems architects, fintech engineers, and ERP developers.
 
-*Focused on Double-Entry General Ledgers, Multi-Entity Consolidation, Financial Close Management, Subledger Accounting Hubs, Automated Reconciliation & Programmable Financial Ledgers*  
+---
 
-**Last updated: December 2026**
+## 📑 Table of Contents
 
+- [📈 Sector Overview & Market Dynamics](#-sector-overview--market-dynamics)
+- [🏢 SaaS / Hosted Platforms](#-saas--hosted-platforms)
+- [💻 Open-Source GitHub Projects](#-open-source-github-projects)
+- [🤝 How to Contribute](#-how-to-contribute)
+- [⭐ Star History](#-star-history)
+- [☕ Support](#-support)
+- [⚠️ Disclaimer](#%EF%B8%8F-disclaimer)
 
+---
 
-This repository tracks notable **SaaS/commercial platforms** and **open-source projects** for **Enterprise Accounting**. These systems automate multi-entity, multi-currency double-entry general ledgers (GAAP/IFRS compliant), subledger-to-GL accounting rules engines, intercompany eliminations, bank and account reconciliations, month-end financial close checklists, fixed asset depreciation, and audit-ready financial statements.
+## 📈 Sector Overview & Market Dynamics
 
+- **Estimated Market Size:** The global accounting software market is valued at approximately **$22.5 billion – $23.5 billion in 2026** (growing at ~8%–9% CAGR), with the dedicated **enterprise financial management** segment accounting for **$12.4 billion – $14 billion** (~11.6% CAGR) as organizations migrate from legacy on-premise systems to cloud-native, AI-assisted ledgers.
+- **Market Structure:** The sector is **concentrated at the core enterprise ledger tier**—dominated by an oligopoly of incumbents (**SAP, Oracle, Microsoft, and Workday**) due to high switching costs and strict regulatory/audit barriers—while remaining **moderately fragmented across the peripheral stack**, where specialized best-of-breed vendors compete in financial close automation, AP/AR, regional tax/e-invoicing compliance, and programmable fintech ledgers.
 
+---
 
-**Examples** include Oracle Accounting Hub, SAP S/4HANA Finance, Workday Financial Management, BlackLine, Oracle NetSuite, Sage Intacct, Microsoft Dynamics 365 Finance, Infor Financials & Supply Management, OneStream, and FloQast (the category leaders). 
-
-
-
-**Open-source emphasis**: This section is heavily expanded with every major active project for self-hosting, full-stack enterprise ERP and accounting suites (ERPNext, Odoo, iDempiere, OFBiz, Tryton), programmable high-throughput double-entry ledgers (Formance, TigerBeetle, Blnk, Midaz), modern continuous accounting platforms (Bigcapital, Akaunting, Frappe Books), and plain-text accounting engines (Ledger, hledger, Beancount) — ideal for CFOs, financial systems architects, fintech engineers, and ERP developers.
-
-
-
-Contributions welcome! Open a PR to add/update entries. Keep descriptions factual and link to official sites.
-
-
-
-## Table of Contents
-
-- [SaaS/Hosted Platforms](#saashosted-platforms)
-
-- [Open-Source GitHub Projects](#open-source-github-projects)
-
-- [How to Contribute](#how-to-contribute)
-
-- [Disclaimer](#disclaimer)
-
-
-
-## SaaS/Hosted Platforms
+## 🏢 SaaS / Hosted Platforms
 
 | Product | Description | Pricing (Starting Tier) | Free Tier / Trial Limits | Company Size (Revenue / Valuation) |
 | :--- | :--- | :--- | :--- | :--- |
@@ -56,136 +52,106 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 | **[OneStream](https://onestream.com)** | Unified Corporate Performance Management (CPM) platform consolidating financial close, multi-entity consolidation, budgeting, planning, and financial signaling into a single application. | **$50,000/year** (~$4,167/month) entry-level implementation | **0-day free trial** (scheduled vendor demos & PoCs only) | **~$601.9M** FY25 revenue / **~$4.5B–$5.9B** pre-acquisition market cap |
 | **[FloQast](https://floqast.com)** | Accountant-built close management and reconciliation software integrating with ERPs and spreadsheets to orchestrate month-end checklists, flux analysis, and audit readiness. | **$10,000/year** (~$833/month) or **~$999/month** baseline (entity-based, unlimited users) | **0-day free trial** (scheduled custom walkthroughs only) | **$200M+** ARR (Jan 2026) / **$1.6B** Series E valuation |
 
+---
 
+## 💻 Open-Source GitHub Projects
 
-## Open-Source GitHub Projects
+Sorted by GitHub star count (descending):
 
+- **[Apache Superset (`apache/superset`)](https://github.com/apache/superset)** [![GitHub stars](https://img.shields.io/github/stars/apache/superset?style=social&color=white)](https://github.com/apache/superset/stargazers)  
+  Modern open-source data exploration and Business Intelligence platform commonly layered over enterprise general ledgers to build multi-entity FP&A dashboards, flux analyses, and executive board packs.
 
-
-- **[ERPNext (`frappe/erpnext`)](https://github.com)**  
-
-  Flagship open-source enterprise ERP and double-entry accounting suite featuring multi-company consolidation, multi-currency ledgers, cost centers, budgeting, fixed assets, tax compliance, and immutable audit trails.
-
-
-
-- **[Odoo Community Edition (`odoo/odoo`)](https://github.com)**  
-
+- **[Odoo Community Edition (`odoo/odoo`)](https://github.com/odoo/odoo)** [![GitHub stars](https://img.shields.io/github/stars/odoo/odoo?style=social&color=white)](https://github.com/odoo/odoo/stargazers)  
   Comprehensive open-source modular business suite offering full double-entry general ledger accounting, multi-currency journals, automated bank statement synchronization, and fiscal localizations.
 
+- **[Metabase (`metabase/metabase`)](https://github.com/metabase/metabase)** [![GitHub stars](https://img.shields.io/github/stars/metabase/metabase?style=social&color=white)](https://github.com/metabase/metabase/stargazers)  
+  Open-source BI and analytics platform widely used by finance teams to query PostgreSQL/ERPNext/Odoo ledgers for real-time P&L, cash-flow, and audit reporting.
 
+- **[ERPNext (`frappe/erpnext`)](https://github.com/frappe/erpnext)** [![GitHub stars](https://img.shields.io/github/stars/frappe/erpnext?style=social&color=white)](https://github.com/frappe/erpnext/stargazers)  
+  Flagship open-source enterprise ERP and double-entry accounting suite featuring multi-company consolidation, multi-currency ledgers, cost centers, budgeting, fixed assets, tax compliance, and immutable audit trails.
 
-- **[iDempiere](https://github.com)**  
+- **[Firefly III (`firefly-iii/firefly-iii`)](https://github.com/firefly-iii/firefly-iii)** [![GitHub stars](https://img.shields.io/github/stars/firefly-iii/firefly-iii?style=social&color=white)](https://github.com/firefly-iii/firefly-iii/stargazers)  
+  Self-hosted double-entry financial manager with powerful automated rule engines, budget tracking, and CSV/bank import pipelines.
 
-  Enterprise-grade open-source ERP and financial management system (descendant of Compiere/ADempiere) featuring multi-organization, multi-accounting-schema support, and OSGi extensibility.
+- **[TigerBeetle (`tigerbeetle/tigerbeetle`)](https://github.com/tigerbeetle/tigerbeetle)** [![GitHub stars](https://img.shields.io/github/stars/tigerbeetle/tigerbeetle?style=social&color=white)](https://github.com/tigerbeetle/tigerbeetle/stargazers)  
+  Distributed financial accounting database written in Zig, engineered for mission-critical safety and ultra-high-throughput double-entry transaction processing.
 
+- **[Invoice Ninja (`invoiceninja/invoiceninja`)](https://github.com/invoiceninja/invoiceninja)** [![GitHub stars](https://img.shields.io/github/stars/invoiceninja/invoiceninja?style=social&color=white)](https://github.com/invoiceninja/invoiceninja/stargazers)  
+  Open-source Accounts Receivable, invoicing, expense tracking, and client payment portal platform integrating with enterprise accounting workflows.
 
+- **[Akaunting (`akaunting/akaunting`)](https://github.com/akaunting/akaunting)** [![GitHub stars](https://img.shields.io/github/stars/akaunting/akaunting?style=social&color=white)](https://github.com/akaunting/akaunting/stargazers)  
+  Self-hosted online accounting software built with Laravel and Vue featuring double-entry modules, invoicing, expense tracking, and an extensible app ecosystem.
 
-- **[Apache OFBiz](https://github.com)**  
-
-  Mature Apache Foundation open-source enterprise resource planning framework with a full double-entry General Ledger, Accounts Payable/Receivable, asset maintenance, and chart-of-accounts engine.
-
-
-
-- **[Tryton](https://github.com)**  
-
-  Modular, three-tier open-source enterprise business platform written in Python offering strict double-entry accounting, analytic accounting, multi-currency support, and clean auditability.
-
-
-
-- **[Dolibarr ERP & CRM](https://github.com)**  
-
+- **[Dolibarr ERP & CRM (`Dolibarr/dolibarr`)](https://github.com/Dolibarr/dolibarr)** [![GitHub stars](https://img.shields.io/github/stars/Dolibarr/dolibarr?style=social&color=white)](https://github.com/Dolibarr/dolibarr/stargazers)  
   Accessible, modular open-source ERP and accounting suite providing double-entry bookkeeping, bank reconciliation, VAT/tax reporting, and multi-user permissions.
 
+- **[Beancount (`beancount/beancount`)](https://github.com/beancount/beancount)** [![GitHub stars](https://img.shields.io/github/stars/beancount/beancount?style=social&color=white)](https://github.com/beancount/beancount/stargazers)  
+  Python-based plain-text double-entry accounting engine enforcing strict syntax, multi-currency balance assertions, and programmatic financial reporting.
 
+- **[Ledger (`ledger/ledger`)](https://github.com/ledger/ledger)** [![GitHub stars](https://img.shields.io/github/stars/ledger/ledger?style=social&color=white)](https://github.com/ledger/ledger/stargazers)  
+  Fast, command-line double-entry accounting system written in C++ that processes plain-text ledger files for instant balance sheets and income statements.
 
-- **[Bigcapital](https://github.com)**  
+- **[Kill Bill (`killbill/killbill`)](https://github.com/killbill/killbill)** [![GitHub stars](https://img.shields.io/github/stars/killbill/killbill?style=social&color=white)](https://github.com/killbill/killbill/stargazers)  
+  Open-source subscription billing and payment orchestration platform often used as a subledger feeding enterprise general ledgers.
 
-  Modern, open-source continuous accounting and financial reporting platform built with TypeScript featuring double-entry ledgers, multi-currency accounts, automated bank rules, and real-time P&L/Balance Sheets.
-
-
-
-- **[Akaunting](https://github.com)**  
-
-  Free, self-hosted open-source online accounting software built with Laravel and Vue featuring double-entry modules, invoicing, expense tracking, and an extensible app ecosystem.
-
-
-
-- **[Formance Ledger (Numary)](https://github.com)**  
-
-  Programmable, open-source double-entry accounting hub written in Go—ideal as a modern subledger-to-GL engine for high-volume fintech, marketplace, and enterprise transaction streams.
-
-
-
-- **[TigerBeetle](https://github.com)**  
-
-  Mission-critical distributed financial accounting database engineered in Zig for ultra-high-throughput, strictly serializable double-entry debit/credit processing and immutable ledger integrity.
-
-
-
-- **[Blnk](https://github.com)**  
-
-  Open-source financial ledger backend built in Go offering double-entry accounting, multi-currency wallets, escrow holds, and automated transaction reconciliation.
-
-
-
-- **[Midaz (Lerian Studio)](https://github.com)**  
-
-  Cloud-native, open-source multi-asset financial ledger engineered in Go and Rust for multi-entity accounting, chart-of-accounts hierarchies, and real-time balance tracking.
-
-
-
-- **[GnuCash](https://github.com)**  
-
-  Battle-tested, double-entry open-source financial accounting system supporting scheduled transactions, multi-currency accounts, small-business AP/AR, and SQL backends (PostgreSQL/MySQL/SQLite).
-
-
-
-- **[Beancount](https://github.com)**  
-
-  Strict, double-entry plain-text accounting language and engine written in Python enabling Git-versioned ledgers, programmable reconciliation scripts, and automated financial statements.
-
-
-
-- **[hledger](https://github.com)**  
-
-  Fast, reliable, cross-platform open-source plain-text accounting suite written in Haskell supporting multi-currency double-entry ledgers, CSV/OFX bank import rules, and terminal/web reporting.
-
-
-
-- **[Ledger (`ledger/ledger`)](https://github.com)**  
-
-  Pioneering, high-speed command-line double-entry accounting system written in C++ capable of querying multi-year plain-text general ledgers in milliseconds.
-
-
-
-- **[Fava (`beancount/fava`)](https://github.com)**  
-
-  Sleek, modern web interface for Beancount providing interactive balance sheets, income statements, trial balances, and visual financial close drill-downs.
-
-
-
-- **[Frappe Books](https://github.com)**  
-
+- **[Frappe Books (`frappe/books`)](https://github.com/frappe/books)** [![GitHub stars](https://img.shields.io/github/stars/frappe/books?style=social&color=white)](https://github.com/frappe/books/stargazers)  
   Clean, offline-first open-source desktop double-entry accounting application built on Electron and SQLite for small businesses and subsidiaries.
 
+- **[hledger (`simonmichael/hledger`)](https://github.com/simonmichael/hledger)** [![GitHub stars](https://img.shields.io/github/stars/simonmichael/hledger?style=social&color=white)](https://github.com/simonmichael/hledger/stargazers)  
+  Robust, cross-platform plain-text accounting tool written in Haskell with CLI, terminal UI, and web interfaces for tracking double-entry transactions.
 
+- **[GnuCash (`gnucash/gnucash`)](https://github.com/gnucash/gnucash)** [![GitHub stars](https://img.shields.io/github/stars/gnucash/gnucash?style=social&color=white)](https://github.com/gnucash/gnucash/stargazers)  
+  Mature, cross-platform double-entry accounting software supporting small-business AP/AR, scheduled transactions, and SQL/XML backends.
 
-- **[FrontAccounting](https://github.com)**  
+- **[Bigcapital (`bigcapitalhq/bigcapital`)](https://github.com/bigcapitalhq/bigcapital)** [![GitHub stars](https://img.shields.io/github/stars/bigcapitalhq/bigcapital?style=social&color=white)](https://github.com/bigcapitalhq/bigcapital/stargazers)  
+  Modern, open-source continuous accounting and financial reporting platform built with TypeScript featuring double-entry ledgers, multi-currency accounts, automated bank rules, and real-time P&L/Balance Sheets.
 
+- **[Fava (`beancount/fava`)](https://github.com/beancount/fava)** [![GitHub stars](https://img.shields.io/github/stars/beancount/fava?style=social&color=white)](https://github.com/beancount/fava/stargazers)  
+  Sleek, modern web interface for Beancount providing interactive balance sheets, income statements, trial balances, and visual financial close drill-downs.
+
+- **[Formance Ledger (`formancehq/ledger`)](https://github.com/formancehq/ledger)** [![GitHub stars](https://img.shields.io/github/stars/formancehq/ledger?style=social&color=white)](https://github.com/formancehq/ledger/stargazers)  
+  Programmable open-source financial ledger written in Go with a domain-specific language (Numscript) for orchestrating complex multi-party money flows and wallets.
+
+- **[Apache OFBiz (`apache/ofbiz-framework`)](https://github.com/apache/ofbiz-framework)** [![GitHub stars](https://img.shields.io/github/stars/apache/ofbiz-framework?style=social&color=white)](https://github.com/apache/ofbiz-framework/stargazers)  
+  Mature Apache Foundation open-source enterprise resource planning framework with a full double-entry General Ledger, Accounts Payable/Receivable, asset maintenance, and chart-of-accounts engine.
+
+- **[iDempiere (`idempiere/idempiere`)](https://github.com/idempiere/idempiere)** [![GitHub stars](https://img.shields.io/github/stars/idempiere/idempiere?style=social&color=white)](https://github.com/idempiere/idempiere/stargazers)  
+  Enterprise-grade open-source ERP and financial management system (descendant of Compiere/ADempiere) featuring multi-organization, multi-accounting-schema support, and OSGi extensibility.
+
+- **[Blnk (`blnkfinance/blnk`)](https://github.com/blnkfinance/blnk)** [![GitHub stars](https://img.shields.io/github/stars/blnkfinance/blnk?style=social&color=white)](https://github.com/blnkfinance/blnk/stargazers)  
+  Open-source, PCI-DSS compliant ledger service written in Go for fintechs to record double-entry transactions, manage balances, and handle multi-currency ledgers via APIs.
+
+- **[Tryton (`tryton/tryton`)](https://github.com/tryton/tryton)** [![GitHub stars](https://img.shields.io/github/stars/tryton/tryton?style=social&color=white)](https://github.com/tryton/tryton/stargazers)  
+  Modular, three-tier open-source enterprise business platform written in Python offering strict double-entry accounting, analytic accounting, multi-currency support, and clean auditability.
+
+- **[FrontAccounting (`FrontAccountingERP/FA`)](https://github.com/FrontAccountingERP/FA)** [![GitHub stars](https://img.shields.io/github/stars/FrontAccountingERP/FA?style=social&color=white)](https://github.com/FrontAccountingERP/FA/stargazers)  
   Lightweight, web-based open-source double-entry accounting and ERP system supporting multi-currency general ledgers, dimensions, inventory valuation, and tax reporting.
 
+---
 
+## 🤝 How to Contribute
 
-- **[Apache Superset & Metabase](https://github.com)**  
+Contributions are welcome! Open a Pull Request to add or update entries. Please keep descriptions factual, include official links, and verify pricing or GitHub repository URLs before submitting.
 
-  Open-source Business Intelligence platforms commonly layered over ERPNext/Odoo/PostgreSQL general ledgers to build multi-entity FP&A dashboards, flux analyses, and executive board packs.
+---
 
+## ⭐ Star History
 
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Enterprise-Accounting&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Enterprise-Accounting&type=date&legend=top-left)
 
-### Additional Strong Open-Source Options
+---
 
+## ☕ Support
 
+Thank you for exploring **Awesome Enterprise Accounting**! If you found this curated list helpful, please consider:
 
-- **[Firefly III](https://github.com)** — Self-hosted double-entry financial manager with powerful automated rule engines, budget tracking, and CSV/bank import pipelines.
+- ⭐ **Starring** this repository
+- 🍴 **Forking** and contributing new projects or pricing updates
+- 📢 **Sharing** it with your finance, ERP, and fintech engineering teams
+- ☕ **[Buy me a coffee / Sponsor on GitHub](https://github.com/sponsors/ishandutta2007)**
 
-- **[Invoice Ninja](https://github.com)** — Open-source Accounts Receivable, invoicing, and client payment portal platform integrating with accounting workflows.
+---
+
+## ⚠️ Disclaimer
+
+Pricing, free trial terms, and company revenue/valuation figures are compiled from public vendor disclosures and market research as of December 2026 and are subject to change. Always verify directly with the vendor before making procurement decisions.

@@ -56,7 +56,7 @@ This repository tracks the leading **commercial enterprise accounting SaaS platf
 
 ## 💻 Open-Source GitHub Projects
 
-Sorted by GitHub Stars_Count (descending):
+Sorted by GitHub_Stars_Count (descending):
 
 - **[Apache Superset (`apache/superset`)](https://github.com/apache/superset)** [![GitHub_Stars](https://img.shields.io/github/stars/apache/superset?style=social&color=white)](https://github.com/apache/superset/stargazers)  
   Modern open-source data exploration and Business Intelligence platform commonly layered over enterprise general ledgers to build multi-entity FP&A dashboards, flux analyses, and executive board packs.
